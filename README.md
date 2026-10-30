@@ -1,6 +1,6 @@
 # 🚀 EmailValidator - Professional Email Validation SaaS
 
-> **Enterprise-grade email validation with 99.9% accuracy. Trusted by 10,000+ companies worldwide.**
+> Email validation with syntax, domain/MX, SMTP and role-account checks.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
@@ -16,8 +16,8 @@
 - **Role Detection** - Identify role-based vs personal emails
 
 ### 🚀 **Professional Features**
-- **Real-time Processing** - Instant results with 99.9% accuracy
-- **Bulk Processing** - Handle millions of emails efficiently
+- **Real-time Processing** - Results returned per request
+- **Bulk Processing** - Validate lists in batches
 - **API Access** - RESTful API for integrations
 - **Multiple Export Formats** - CSV, JSON, Excel
 - **Advanced Analytics** - Detailed reporting and insights
@@ -221,8 +221,6 @@ PLANS = {
 
 ### Data Protection
 - **Encryption** - Data encrypted in transit and at rest
-- **GDPR Compliance** - EU data protection regulations
-- **SOC 2** - Security compliance framework
 - **Data Retention** - Configurable retention policies
 
 ### Security Features
@@ -279,7 +277,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 # Email Validator
 
-Professional email validation service with 93% accuracy.
+Email validation service.
 
 ## Quick Start
 
